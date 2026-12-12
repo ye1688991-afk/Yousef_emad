@@ -1,84 +1,488 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JOXS STORE | هدوم رجالي</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f0f0f">
+<title>JOXS STORE | هدوم رجالي - تيشيرتات وهوديز وكارجو</title>
+<meta name="description" content="JOXS STORE - هدوم رجالي أوفرسايز: تيشيرتات، هوديز، سويت شيرت وكارجو. دفع عند الاستلام، شحن لكل محافظات مصر، واستبدال خلال 7 أيام.">
+<link rel="preconnect" href="https://images.pexels.com">
+<link rel="dns-prefetch" href="https://images.pexels.com">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0f0f0f;color:#fff}
-header{background:#000;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20}
-.logo{font-size:24px;font-weight:900}.logo span{color:#d4ff00}
-.topbtns{display:flex;gap:8px}
-.topbtns button,a.top{background:#25D366;color:#fff;border:0;padding:9px 14px;border-radius:20px;font-weight:bold;text-decoration:none;cursor:pointer}
-.topbtns button{background:#d4ff00;color:#000}
-.hero{text-align:center;padding:55px 18px}
-.hero h1{font-size:40px;line-height:1.25}.hero h1 span{color:#d4ff00}
-.hero p{color:#aaa;margin:14px 0 20px}
-.hero button{background:#d4ff00;border:0;padding:14px 26px;border-radius:25px;font-weight:900;font-size:16px}
-.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.badges span{background:#1c1c1c;border:1px solid #333;padding:8px 14px;border-radius:20px;font-size:13px}
-.sec{max-width:1000px;margin:auto;padding:10px 15px}
-.sec h2{font-size:24px;margin:25px 0 12px}.sec h2 span{color:#d4ff00}
-.cats{display:flex;gap:8px;flex-wrap:wrap}
-.cats button{background:#222;color:#fff;border:1px solid #333;padding:10px 18px;border-radius:20px;cursor:pointer}
-.cats button.active{background:#d4ff00;color:#000;font-weight:bold}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:15px}
-@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}}
-.card{background:#1c1c1c;border-radius:18px;overflow:hidden;padding-bottom:12px;position:relative}
-.card img{width:100%;height:260px;object-fit:cover}
-.badge{position:absolute;top:10px;right:10px;background:#d4ff00;color:#000;font-size:12px;font-weight:900;padding:5px 10px;border-radius:20px}
-.card h3{padding:10px 12px 2px;font-size:16px}
-.card p{padding:0 12px;color:#aaa;font-size:13px}
-.price{padding:8px 12px;font-size:19px;font-weight:900;color:#d4ff00}
-.price s{color:#777;font-size:14px;margin-right:6px}
-.card button{margin:0 12px;width:calc(100% - 24px);background:#fff;border:0;padding:11px;border-radius:12px;font-weight:bold;cursor:pointer}
-.rev{background:#1c1c1c;border-radius:16px;padding:16px;margin-bottom:12px;line-height:1.7}
-.rev b{color:#d4ff00}.stars{color:#FFD700}
-.faq{background:#1c1c1c;border-radius:14px;padding:14px;margin-bottom:10px}
-.faq b{display:block;margin-bottom:5px}.faq p{color:#aaa;font-size:14px}
-footer{text-align:center;padding:25px;color:#666;font-size:13px;line-height:1.8}
-.cartbox{position:fixed;bottom:15px;left:15px;right:15px;background:#d4ff00;color:#000;padding:14px;border-radius:16px;display:none;z-index:30;font-weight:bold;text-align:center;cursor:pointer}
+:root{
+--bg:#0f0f0f; --panel:#1a1a1a; --panel2:#222; --line:#2e2e2e;
+--lime:#d4ff00; --txt:#fff; --muted:#a3a3a3;
+--wa:#25D366; --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+background:var(--bg);color:var(--txt);
+font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
+line-height:1.7;overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+.ic{width:16px;height:16px;flex:0 0 auto;vertical-align:-3px}
+.sec-t .ic{width:19px;height:19px;color:var(--lime)}
+.icw{display:inline-flex;color:var(--lime)}
+.icw .ic{width:18px;height:18px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+/* header */
+header{
+position:sticky;top:0;z-index:40;background:rgba(0,0,0,.92);
+backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;max-width:1080px;margin:auto}
+.logo{font-size:21px;font-weight:900;letter-spacing:.5px}
+.logo span{color:var(--lime)}
+.hbtns{display:flex;align-items:center;gap:8px}
+.btn-wa{
+background:var(--wa);color:#06240f;font-weight:800;font-size:14px;
+padding:9px 14px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;
+}
+.btn-cart{
+background:var(--lime);color:#000;font-weight:900;font-size:14px;
+padding:9px 14px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;
+}
+.btn-cart .n{
+background:#000;color:var(--lime);border-radius:999px;min-width:20px;height:20px;
+display:inline-flex;align-items:center;justify-content:center;font-size:12px;padding:0 5px;
+}
+/* hero */
+.hero{padding:44px 16px 30px;text-align:center;position:relative;overflow:hidden}
+.hero:before{
+content:"";position:absolute;inset:-40% 50% auto auto;width:420px;height:420px;
+background:radial-gradient(circle,rgba(212,255,0,.16),transparent 65%);transform:translateX(50%);
+}
+.hero h1{font-size:clamp(28px,8vw,46px);line-height:1.3;font-weight:900;position:relative}
+.hero h1 em{color:var(--lime);font-style:normal}
+.hero p{color:var(--muted);margin:12px auto 22px;max-width:520px;font-size:15px;position:relative}
+.hero .cta{
+background:var(--lime);color:#000;font-weight:900;font-size:16px;
+padding:14px 30px;border-radius:999px;display:inline-block;
+}
+.trust{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px;position:relative}
+.trust span{
+background:#161616;border:1px solid var(--line);color:#ddd;
+padding:7px 13px;border-radius:999px;font-size:12.5px;white-space:nowrap;
+display:inline-flex;align-items:center;gap:6px;
+}
+.trust .ic{width:14px;height:14px;color:var(--lime)}
+/* sections */
+section{padding:26px 0}
+h2.sec-t{font-size:20px;font-weight:900;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+h2.sec-t b{color:var(--lime)}
+.sec-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+/* filters */
+  .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+background:#1d1d1d;border:1px solid var(--line);color:#e8e8e8;
+padding:9px 16px;border-radius:999px;font-size:14px;white-space:nowrap;font-weight:600;
+}
+.chip.on{background:var(--lime);color:#000;border-color:var(--lime);font-weight:900}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+.card{background:var(--panel);border:1px solid #262626;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.thumb{position:relative;aspect-ratio:4/5;background:#262626;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:center 18%;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.tag{
+position:absolute;top:9px;right:9px;background:var(--lime);color:#000;
+font-size:11px;font-weight:900;padding:4px 9px;border-radius:999px;
+}
+.body{padding:11px 11px 13px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:14.5px;font-weight:800;line-height:1.45}
+.card .mat{font-size:12px;color:var(--muted)}
+.sizes{display:flex;gap:4px;flex-wrap:wrap;margin-top:2px}
+.size{
+flex:1 1 0;min-width:28px;padding:5px 0;text-align:center;font-size:11.5px;font-weight:700;
+border:1px solid #3a3a3a;border-radius:9px;color:#ccc;background:#151515;
+}
+.size.on{border-color:var(--lime);color:#000;background:var(--lime)}
+.price{display:flex;align-items:baseline;gap:7px;margin-top:auto;padding-top:4px}
+.price .now{font-size:17px;font-weight:900;color:var(--lime)}
+.price s{font-size:12.5px;color:#7a7a7a}
+.add{
+background:#fff;color:#000;font-weight:800;font-size:13.5px;
+padding:10px;border-radius:12px;margin-top:4px;width:100%;
+}
+.add:active{transform:scale(.98)}
+/* whatsapp order block */
+.wa-block{
+background:linear-gradient(135deg,#12351f,#0e1a12);
+border:1px solid #1f5c33;border-radius:22px;padding:24px 18px;text-align:center;
+}
+.wa-block .ico{display:inline-flex;color:var(--wa)}.wa-block .ico .ic{width:40px;height:40px}
+.wa-block a.big .ic{width:18px;height:18px;vertical-align:-3px}
+.wa-block h2{font-size:21px;font-weight:900;margin:8px 0 6px}
+.wa-block p{color:#b9d9c5;font-size:14px;max-width:460px;margin:0 auto 16px}
+.wa-block .num{color:#fff;font-weight:900;letter-spacing:1px;font-size:18px;display:block;margin-bottom:14px;direction:ltr}
+.wa-block a.big{
+background:var(--wa);color:#05230f;font-weight:900;font-size:16px;
+padding:14px 26px;border-radius:999px;display:inline-block;
+}
+/* info blocks */
+.info{background:var(--panel);border:1px solid #262626;border-radius:16px;padding:16px;margin-bottom:10px}
+.info h3{font-size:15.5px;font-weight:900;margin-bottom:6px;display:flex;gap:8px;align-items:center}
+.info h3 span{color:var(--lime)}
+.info p,.info li{color:#c7c7c7;font-size:14px}
+.info ul{padding-inline-start:18px;margin-top:4px}
+.info li{margin-bottom:3px}
+.two{display:grid;gap:10px}
+@media(min-width:720px){.two{grid-template-columns:1fr 1fr;align-items:start}}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+th,td{padding:9px 8px;border-bottom:1px solid #2b2b2b;text-align:center}
+th{color:var(--lime);font-weight:800;background:#151515;font-size:12.5px}
+td:first-child,th:first-child{color:#fff;font-weight:700}
+.note{color:#8b8b8b;font-size:12px;margin-top:8px}
+/* contact */
+.contact{background:var(--panel);border:1px solid #262626;border-radius:16px;padding:18px;text-align:center}
+  .contact .num{font-size:20px;font-weight:900;color:var(--lime);direction:ltr;display:block;margin:6px 0 12px}
+.contact .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.contact a.pill{
+border:1px solid #3a3a3a;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:700;color:#eee;
+display:inline-flex;align-items:center;gap:6px;
+}
+.contact a.pill.wa{background:var(--wa);color:#06240f;border-color:var(--wa)}
+footer{border-top:1px solid var(--line);margin-top:26px;padding:22px 16px 90px;text-align:center;color:#777;font-size:12.5px;line-height:1.9}
+footer b{color:#bbb}
+/* sticky cart bar */
+.bar{
+position:fixed;inset:auto 12px 12px 12px;z-index:45;
+background:var(--lime);color:#000;border-radius:16px;padding:13px 16px;
+display:none;align-items:center;justify-content:space-between;gap:10px;
+font-weight:900;font-size:14.5px;box-shadow:0 10px 30px rgba(0,0,0,.5);
+}
+.bar.show{display:flex}
+@media(min-width:720px){.bar{inset:auto auto 20px 20px;right:auto;max-width:340px}}
+/* drawer */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}
+.overlay.show{opacity:1;pointer-events:auto}
+.drawer{
+position:fixed;inset:auto 0 0 0;z-index:51;background:#141414;
+border-radius:22px 22px 0 0;border-top:1px solid #2b2b2b;
+max-height:88vh;display:flex;flex-direction:column;
+transform:translateY(105%);transition:transform .25s ease;
+}
+.drawer.show{transform:translateY(0)}
+@media(min-width:720px){
+.drawer{inset:auto auto 0 0;right:auto;width:420px;margin:0 0 0 0;border-radius:22px 22px 0 0;transform:translateX(-110%)}
+.drawer.show{transform:translateX(0)}
+}
+.dhead{display:flex;align-items:center;justify-content:space-between;padding:15px 16px;border-bottom:1px solid #2b2b2b}
+.dhead b{font-size:16px}
+.dhead button{font-size:22px;line-height:1;color:#bbb}
+.ditems{overflow-y:auto;padding:10px 14px;flex:1}
+.ditem{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #242424}
+.ditem img{width:62px;height:78px;object-fit:cover;border-radius:10px;background:#262626}
+.ditem .nm{font-size:13.5px;font-weight:800}
+.ditem .sz{font-size:12px;color:var(--muted)}
+.ditem .pr{font-size:13.5px;color:var(--lime);font-weight:900;margin-top:2px}
+.qty{display:flex;align-items:center;gap:8px;margin-inline-start:auto}
+.qty button{width:28px;height:28px;border:1px solid #3a3a3a;border-radius:8px;font-size:16px;font-weight:900;color:#fff}
+.qty span{min-width:18px;text-align:center;font-weight:800;font-size:13px}
+.dempty{color:var(--muted);text-align:center;padding:34px 10px;font-size:14px}
+.dfoot{padding:14px 16px 18px;border-top:1px solid #2b2b2b;background:#101010}
+.dfoot .tot{display:flex;justify-content:space-between;font-weight:900;font-size:15px;margin-bottom:10px}
+.dfoot .tot b{color:var(--lime)}
+.dfoot .go{width:100%;background:var(--wa);color:#05230f;font-weight:900;font-size:15.5px;padding:14px;border-radius:14px}
+.dfoot .hint{color:#7d7d7d;font-size:11.5px;text-align:center;margin-top:8px}
+/* toast */
+.toast{
+position:fixed;inset:auto 0 auto 0;top:66px;margin:auto;width:max-content;max-width:90vw;
+background:#fff;color:#000;font-weight:800;font-size:13.5px;padding:10px 18px;border-radius:999px;
+z-index:60;opacity:0;transform:translateY(-10px);transition:.2s;pointer-events:none;
+}
+.toast.show{opacity:1;transform:translateY(0)}
 </style>
 </head>
 <body>
-<header><div class="logo">JOXS <span>STORE</span></div><div class="topbtns"><button onclick="showCart()">🛒 السلة (<span id="count">0</span>)</button><a class="top" href="https://wa.me/201040453468">واتساب</a></div></header>
-<div class="hero"><h1>لبسك اللي <span>هيخليك</span><br>مختلف.</h1><p>تيشيرتات - هوديز - بناطيل | خامة نضيفة وسعر على قد الايد</p><button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">تسوق دلوقتي ↓</button><div class="badges"><span>✅ الدفع عند الاستلام</span><span>🚚 شحن سريع</span><span>🔁 استبدال سهل</span><span>⭐ تقييم 4.9</span></div></div>
-<div class="sec"><h2>🔥 <span>الاكثر مبيعاً</span></h2>
-<div class="cats"><button class="active" onclick="filter('all',this)">الكل</button><button onclick="filter('tshirt',this)">تيشيرتات</button><button onclick="filter('hoodie',this)">هوديز</button><button onclick="filter('pants',this)">بناطيل</button></div>
-<div class="grid" id="shop"></div>
-<h2>⭐ <span>آراء عملائنا</span></h2>
-<div class="rev"><div class="stars">★★★★★</div><b>عمر - القاهرة</b><p>"الخامة طلعت احسن من الصور بكتير، والاوردر وصل في يومين بس."</p></div>
-<div class="rev"><div class="stars">★★★★★</div><b>يوسف - الجيزة</b><p>"الهودي تقيل وخامته نضيفة، والمقاس مظبوط."</p></div>
-<div class="rev"><div class="stars">★★★★★</div><b>كريم - اسكندرية</b><p>"تعامل محترم والشحن سريع. البنطلون الكارجو جامد."</p></div>
-<h2>❓ <span>اسئلة شائعة</span></h2>
-<div class="faq"><b>الشحن بياخد قد ايه؟</b><p>القاهرة والجيزة من 1 لـ 3 ايام، باقي المحافظات من 2 لـ 4 ايام.</p></div>
-<div class="faq"><b>الدفع ازاي؟</b><p>الدفع عند الاستلام، او فودافون كاش.</p></div>
-<div class="faq"><b>لو المقاس مش مظبوط؟</b><p>بتقدر تستبدل خلال 7 ايام.</p></div>
+<header>
+<div class="hrow">
+<div class="logo">JOXS <span>STORE</span></div>
+<div class="hbtns">
+  <a class="btn-wa" href="https://wa.me/201040453468?text=%D8%A7%D8%B2%D8%A7%D9%8A%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5A8.4 8.4 0 0 1 12 20a9 9 0 0 1-3.9-.9L3 21l1.9-4.6A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg> واتساب</a>
+<button class="btn-cart" onclick="openCart()" aria-label="فتح السلة"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="19" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/></svg> <span class="n" id="count">0</span></button>
 </div>
-<footer>JOXS STORE © 2026<br>للطلب والاستفسار واتساب - شحن لكل المحافظات<br>للتواصل: 01040453468</footer>
-<div class="cartbox" id="cartbox" onclick="order()">اطلب اللي في السلة على واتساب →</div>
+</div>
+</header>
+<div class="hero">
+<h1>لبسك اللي <em>هيخليك</em><br>مختلف.</h1>
+<p>تيشيرتات أوفرسايز، هوديز، سويت شيرت وكارجو. خامات نضيفة، قصّات واسعة، وأسعار على قد الإيد.</p>
+<a class="cta" href="#shop">تسوق دلوقتي ↓</a>
+<div class="trust">
+<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> الدفع عند الاستلام</span>
+<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h13v13H1z"/><path d="M14 8h4l4 4v4h-8z"/><circle cx="5" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg> شحن لكل المحافظات</span>
+<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.3-6.4L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.3 6.4L3 16"/><path d="M3 21v-5h5"/></svg> استبدال خلال 7 أيام</span>
+</div>
+</div>
+<section id="shop" class="wrap">
+<h2 class="sec-t"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2s5 5 5 9a5 5 0 0 1-10 0c0-1.3.5-2.4.5-2.4S5 11 5 14a7 7 0 0 0 14 0c0-5.5-7-12-7-12Z"/></svg> <b>المنتجات</b></h2>
+<p class="sec-sub">اختار مقاسك من الكارت، وبعدين ضيفه للسلة.</p>
+<div class="chips" role="tablist" aria-label="تصنيفات المنتجات">
+<button class="chip on" data-cat="all" onclick="filter('all',this)">الكل</button>
+<button class="chip" data-cat="tshirt" onclick="filter('tshirt',this)">تيشيرتات</button>
+<button class="chip" data-cat="hoodie" onclick="filter('hoodie',this)">هوديز</button>
+<button class="chip" data-cat="sweat" onclick="filter('sweat',this)">سويت شيرت</button>
+<button class="chip" data-cat="pants" onclick="filter('pants',this)">بناطيل</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+<!--
+ملاحظة ليوسف (تتشال قبل النشر النهائي):
+صور المنتجات هنا صور مجانية الترخيص من Pexels، ومستخدمة مؤقتًا كـ Placeholder
+لحد ما تصوّر قطعك الحقيقية. لما تصور: خلفية واحدة فاتحة، نفس الإضاءة،
+مقاس واحد (طولي 4:5)، وبعدين بدّل رابط img في مصفوفة products في آخر الصفحة.
+ملاحظة تانية: المقاسات في جدول دليل المقاسات تقديرية — بدّلها بمقاسات قطعك
+الحقيقية بالسنتيمتر، وبكده تقلل الاستبدال.
+-->
+<section class="wrap">
+<div class="wa-block">
+  <div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5A8.4 8.4 0 0 1 12 20a9 9 0 0 1-3.9-.9L3 21l1.9-4.6A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg></div>
+<h2>اطلب على واتساب</h2>
+<p>محتار في المقاس؟ عايز تعرف الخامة أو ميعاد الوصول لمحافظتك؟ ابعتلنا على واتساب وهنرد عليك بنفسنا، وبعدها نبعتلك الطلب ونتفق على التفاصيل.</p>
+<span class="num">01040453468</span>
+<a class="big" href="https://wa.me/201040453468" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5A8.4 8.4 0 0 1 12 20a9 9 0 0 1-3.9-.9L3 21l1.9-4.6A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg> افتح محادثة واتساب</a>
+</div>
+</section>
+<section class="wrap">
+<h2 class="sec-t"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg> <b>الشحن والدفع</b></h2>
+<div class="two">
+<div class="info">
+<h3><span class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h13v13H1z"/><path d="M14 8h4l4 4v4h-8z"/><circle cx="5" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg></span> سياسة الشحن</h3>
+<ul>
+<li>بنشحن لكل محافظات مصر.</li>
+<li>التوصيل عادة من 2 لـ 4 أيام عمل، والقاهرة والجيزة غالبًا أسرع.</li>
+<li>تكلفة الشحن بتتحدد حسب المحافظة، وبتتأكد معاك على واتساب قبل ما نبعته.</li>
+<li>بنبعتلك تأكيد الطلب وموعد الشحن على واتساب.</li>
+</ul>
+</div>
+<div class="info">
+<h3><span class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/></svg></span> طرق الدفع</h3>
+<ul>
+<li><b>الدفع عند الاستلام</b> — بتدفع للمندوب لما توصلك القطعة.</li>
+<li><b>فودافون كاش</b> — ابعتلنا على واتساب وهنبعتلك رقم المحفظة ونتأكد من الطلب.</li>
+<li>لو عندك أي استفسار عن الدفع، كلمنا على واتساب قبل تأكيد الطلب.</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="wrap">
+<h2 class="sec-t"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.3-6.4L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.3 6.4L3 16"/><path d="M3 21v-5h5"/></svg> <b>الاستبدال والاسترجاع</b></h2>
+<div class="info">
+<h3><span class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span> استبدال أو استرجاع خلال 7 أيام</h3>
+<ul>
+<li>عندك 7 أيام من يوم الاستلام تستبدل المقاس أو ترجع القطعة.</li>
+<li>شرط الاستبدال إن القطعة تكون متلبستش ومتغسلتش والتاج لسه عليها.</li>
+<li>ابعتلنا على واتساب برقم الأوردر وصورة القطعة، وهنرتب معاك الاستبدال.</li>
+<li>لو القطعة فيها عيب من عندنا، بنتحمل الشحن كامل.</li>
+<li>لو الاستبدال أو الرجوع بسبب اختيار المقاس، شحن الرجوع على العميل.</li>
+</ul>
+</div>
+</section>
+<section class="wrap">
+  <h2 class="sec-t"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="8" width="20" height="8" rx="1.5"/><path d="M7 8v3M11 8v3M15 8v3M19 8v3"/></svg> <b>دليل المقاسات</b></h2>
+<p class="sec-sub">كل المقاسات بالسنتيمتر، والقطع أوفرسايز فخد مقاسك المعتاد أو أصغر لو بتحب القصّة أضيق.</p>
+<div class="info">
+<table>
+<thead>
+<tr><th>المقاس</th><th>عرض الصدر</th><th>الطول</th><th>وزن مناسب</th></tr>
+</thead>
+<tbody>
+<tr><td>M</td><td>54</td><td>70</td><td>55 - 65 كجم</td></tr>
+<tr><td>L</td><td>57</td><td>72</td><td>65 - 78 كجم</td></tr>
+<tr><td>XL</td><td>60</td><td>74</td><td>78 - 90 كجم</td></tr>
+<tr><td>XXL</td><td>63</td><td>76</td><td>90 - 105 كجم</td></tr>
+</tbody>
+</table>
+<p class="note">المقاسات تقديرية بفرق ±2 سم. لو لسه محتار، ابعتلنا طولك ووزنك على واتساب وهنقولك المقاس الأنسب.</p>
+</div>
+</section>
+<section class="wrap">
+<h2 class="sec-t"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> <b>تواصل معنا</b></h2>
+<div class="contact">
+<p style="color:#c7c7c7;font-size:14px">أي سؤال عن مقاس، شحن، أو استبدال — إحنا على واتساب طول اليوم.</p>
+<span class="num">01040453468</span>
+<div class="row">
+<a class="pill wa" href="https://wa.me/201040453468" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5A8.4 8.4 0 0 1 12 20a9 9 0 0 1-3.9-.9L3 21l1.9-4.6A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg> واتساب</a>
+<a class="pill" href="tel:+201040453468"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg> اتصل بينا</a>
+</div>
+</div>
+</section>
+<footer>
+<b>JOXS STORE</b> © 2026<br>
+هدوم رجالي — شحن لكل محافظات مصر — الدفع عند الاستلام<br>
+واتساب: <span style="direction:ltr;display:inline-block">01040453468</span>
+</footer>
+<div class="bar" id="bar" onclick="openCart()">
+<span id="barTxt">السلة</span>
+<span>اطلب →</span>
+</div>
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="سلة الطلبات">
+<div class="dhead"><b>سلة الطلبات</b><button onclick="closeCart()" aria-label="قفل السلة">×</button></div>
+<div class="ditems" id="ditems"></div>
+<div class="dfoot">
+<div class="tot"><span>الإجمالي</span><b id="total">0 ج.م</b></div>
+<button class="go" onclick="order()">كمّل الطلب على واتساب</button>
+<p class="hint">الشحن بيتحدد حسب المحافظة ويتأكد معاك على واتساب.</p>
+</div>
+</div>
+<div class="toast" id="toast">تمت الإضافة للسلة</div>
 <script>
-const products=[
-{name:"تيشيرت اوفرسايز اسود",cat:"tshirt",price:550,old:700,img:"https://gymarmour.co/cdn/shop/files/44_b41e0a64-8122-4bfb-b403-220996efa712.jpg?v=1750158741&width=3000",tag:"الاكثر مبيعا"},
-{name:"تيشيرت اساسي ابيض",cat:"tshirt",price:550,old:650,img:"https://cdn.shopify.com/s/files/1/0560/3206/7658/files/mens-regular-solid-t-shirt-white-856804.jpg?v=1767890955",tag:"جديد"},
-{name:"تيشيرت اوفرسايز اسود بوكسي",cat:"tshirt",price:550,old:650,img:"https://shop.earthpositive-shirtlabel.fr/85841-thickbox_default/epf-ep50-heavy-boxy-t-shirt.jpg",tag:""},
-{name:"تيشيرت ابيض كلاسيك",cat:"tshirt",price:550,old:650,img:"https://down-ph.img.susercontent.com/file/sg-11134201-821f0-mh06bjl4ifpofd@resize_w828_nl",tag:""},
-{name:"هودي بيج اوفرسايز",cat:"hoodie",price:800,old:950,img:"https://mediahub.boohooman.com/cmm16828_stone_xl?qlt=70&w=549&ssz=true&dpr=2",tag:"الاكثر مبيعا"},
-{name:"هودي بيج فاتح",cat:"hoodie",price:800,old:950,img:"https://mediahub.debenhams.au/cmm19313_stone_xl?qlt=70&w=549&ssz=true&dpr=1",tag:"شتوي"},
-{name:"هودي اوفرسايز بيج غامق",cat:"hoodie",price:800,old:950,img:"https://mediahub.boohooman.com/bmm36295_stone_xl/herren-stone-tall-oversize-hoodie?qlt=85&w=556&h=0&fit=ctn",tag:""},
-{name:"هودي بيج سادة",cat:"hoodie",price:800,old:950,img:"https://mediahub.boohooman.com/cmm16828_stone_xl?qlt=70&w=549&ssz=true&dpr=2",tag:""},
-{name:"بنطلون كارجو زيتي",cat:"pants",price:500,old:650,img:"https://img.myshopline.com/image/store/1711368038347/6570ea22418f5ca6e142620f8936c41b.jpg?w=800&h=800",tag:"الاكثر مبيعا"},
-{name:"بنطلون كارجو اسود باجي",cat:"pants",price:500,old:650,img:"https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_75,w_1080/v1/assets/images/2026/AUGUST/9/Z7HXKkTO_c7cfcb9848344b36a207e24805b35401.jpg",tag:""},
-{name:"بنطلون كارجو اسود",cat:"pants",price:500,old:650,img:"https://fashionspark.com/cdn/shop/files/p-970816304-1_2048x.webp?v=1769108454",tag:""},
-{name:"بنطلون كارجو زيتي فاتح",cat:"pants",price:500,old:650,img:"https://img.myshopline.com/image/store/1711368038347/6570ea22418f5ca6e142620f8936c41b.jpg?w=800&h=800",tag:"جديد"},
+/* ===== بيانات المتجر ===== */
+var WA = "201040453468";
+/* الصور: Pexels (مجانية الترخيص) — مؤقتة لحد ما تصوّر منتجاتك */
+var products = [
+{id:1, name:"تيشيرت أوفرسايز أسود",       cat:"tshirt", price:550, old:700, tag:"الأكثر مبيعًا",
+mat:"قطن ثقيل 240 جرام - قصّة واسعة", sizes:["M","L","XL","XXL"],
+img:"https://images.pexels.com/photos/34970890/pexels-photo-34970890.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:2, name:"تيشيرت أوفرسايز أبيض",       cat:"tshirt", price:550, old:650, tag:"جديد",
+mat:"قطن 100% - قصّة واسعة", sizes:["M","L","XL","XXL"],
+img:"https://images.pexels.com/photos/15875959/pexels-photo-15875959.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:3, name:"تيشيرت أوفرسايز أوف وايت",   cat:"tshirt", price:550, old:650, tag:"",
+mat:"قطن ثقيل - قصّة واسعة", sizes:["M","L","XL"],
+img:"https://images.pexels.com/photos/7561443/pexels-photo-7561443.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:4, name:"هودي أوفرسايز أبيض",         cat:"hoodie", price:850, old:1000, tag:"الأكثر مبيعًا",
+mat:"قطن مبطن فروة - جيب كنجارو", sizes:["M","L","XL","XXL"],
+img:"https://images.pexels.com/photos/6311511/pexels-photo-6311511.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:5, name:"هودي أوفرسايز أسود",         cat:"hoodie", price:850, old:1000, tag:"",
+mat:"قطن مبطن فروة - قصّة واسعة", sizes:["M","L","XL","XXL"],
+img:"https://images.pexels.com/photos/29996214/pexels-photo-29996214.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:6, name:"هودي بيج ميلتون",            cat:"hoodie", price:850, old:1000, tag:"شتوي",
+mat:"ميلتون مبطن - دفا وخامة ناعمة", sizes:["L","XL","XXL"],
+img:"https://images.pexels.com/photos/6311507/pexels-photo-6311507.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:7, name:"طقم سويت شيرت أبيض",         cat:"sweat", price:950, old:1200, tag:"",
+mat:"هودي وسويت بانت نفس الخامة", sizes:["M","L","XL","XXL"],
+img:"https://images.pexels.com/photos/19805883/pexels-photo-19805883.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:8, name:"بنطلون ويد ليج ميلتون بني",            cat:"pants", price:600, old:750, tag:"الأكثر مبيعًا",
+mat:"قطن متين - قصّة واسعة - جيوب على الجنب", sizes:["30","32","34","36"],
+pos:"center 30%",
+img:"https://images.pexels.com/photos/37330070/pexels-photo-37330070.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:9, name:"بنطلون ويد ليج ميلتون كريمي",          cat:"pants", price:600, old:750, tag:"جديد",
+mat:"قطن متين - قصّة واسعة", sizes:["30","32","34","36"],
+img:"https://images.pexels.com/photos/8422379/pexels-photo-8422379.jpeg?auto=compress&cs=tinysrgb&w=800"}
 ];
-let cart=[];
-function render(){document.getElementById('shop').innerHTML=products.map((p,i)=>`<div class="card ${p.cat}">${p.tag?`<span class="badge">${p.tag}</span>`:''}<img src="${p.img}"><h3>${p.name}</h3><p>خامة نضيفة - M / L / XL / XXL</p><div class="price"><s>${p.old} ج</s> ${p.price} ج</div><button onclick="add(${i})">+ اضف للسلة</button></div>`).join('');}
-function filter(t,btn){document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.card').forEach((c,i)=>{let p=products[i]; if(t=='all'||p.cat==t) c.style.display='block'; else c.style.display='none';});}
-function add(i){cart.push(products[i]);document.getElementById('count').innerText=cart.length;let b=document.getElementById('cartbox');b.style.display='block';b.innerText=`🛒 عندك ${cart.length} منتج - دوس هنا تطلبهم على واتساب`;alert('تمت الاضافة للسلة ✅');}
-function showCart(){if(cart.length==0) alert('السلة فاضية، ضيف منتج الاول'); else alert(cart.map(p=>p.name+' - '+p.price+' ج').join('\n')+'\nالاجمالي: '+cart.reduce((a,p)=>a+p.price,0)+' ج');}
-function order(){let total=cart.reduce((a,p)=>a+p.price,0);let msg='عايز اطلب من JOXS:%0A'+cart.map(p=>'- '+p.name+' '+p.price+' ج').join('%0A')+'%0Aالاجمالي: '+total+' ج';window.open('https://wa.me/201040453468?text='+msg,'_blank');}
+var chosen = {};   /* id -> size */
+var cart = {};     /* key id|size -> {id, size, qty} */
+function money(n){ return n.toLocaleString("en-US") + " ج.م"; }
+function render(){
+var g = document.getElementById("grid");
+g.innerHTML = products.map(function(p){
+if(!chosen[p.id]) chosen[p.id] = p.sizes[0];
+var sz = p.sizes.map(function(s){
+return '<button class="size'+(chosen[p.id]===s?' on':'')+'" onclick="pick('+p.id+',\''+s+'\',this)">'+s+'</button>';
+}).join("");
+return '<article class="card" data-cat="'+p.cat+'">'
++ '<div class="thumb">'+(p.tag?'<span class="tag">'+p.tag+'</span>':'')
++ '<img src="'+p.img+'" alt="'+p.name+'" loading="lazy" width="800" height="1000" decoding="async"'
++ ' style="object-position:'+(p.pos||"center 18%")+'"></div>'
++ '<div class="body">'
++ '<h3>'+p.name+'</h3>'
++ '<p class="mat">'+p.mat+'</p>'
++ '<div class="sizes">'+sz+'</div>'
++ '<div class="price"><span class="now">'+money(p.price)+'</span><s>'+money(p.old)+'</s></div>'
++ '<button class="add" onclick="add('+p.id+')">+ أضف للسلة</button>'
++ '</div></article>';
+}).join("");
+}
+function pick(id, size, el){
+chosen[id] = size;
+var card = el.closest(".card");
+card.querySelectorAll(".size").forEach(function(b){ b.classList.remove("on"); });
+el.classList.add("on");
+}
+function filter(cat, btn){
+document.querySelectorAll(".chip").forEach(function(b){ b.classList.remove("on"); });
+btn.classList.add("on");
+document.querySelectorAll(".card").forEach(function(c){
+  c.style.display = (cat === "all" || c.dataset.cat === cat) ? "flex" : "none";
+});
+}
+function byId(id){ for(var i=0;i<products.length;i++) if(products[i].id===id) return products[i]; }
+function add(id){
+var p = byId(id), size = chosen[id] || p.sizes[0], key = id + "|" + size;
+if(cart[key]) cart[key].qty++;
+else cart[key] = {id:id, size:size, qty:1};
+paintCart();
+toast("تمت إضافة " + p.name + " - مقاس " + size);
+}
+function change(key, d){
+if(!cart[key]) return;
+cart[key].qty += d;
+if(cart[key].qty <= 0) delete cart[key];
+paintCart();
+}
+function total(){
+var t = 0;
+for(var k in cart){ t += byId(cart[k].id).price * cart[k].qty; }
+return t;
+}
+function count(){
+var c = 0;
+for(var k in cart){ c += cart[k].qty; }
+return c;
+}
+function paintCart(){
+var n = count(), t = total();
+document.getElementById("count").textContent = n;
+var bar = document.getElementById("bar");
+document.getElementById("barTxt").textContent = "السلة (" + n + ") — " + money(t);
+bar.classList.toggle("show", n > 0);
+var box = document.getElementById("ditems");
+var keys = Object.keys(cart);
+if(!keys.length){
+box.innerHTML = '<p class="dempty">السلة فاضية — اختار مقاسك من المنتجات وابدأ التسوق.</p>';
+} else {
+box.innerHTML = keys.map(function(k){
+var it = cart[k], p = byId(it.id);
+return '<div class="ditem">'
++ '<img src="'+p.img+'" alt="'+p.name+'" loading="lazy">'
++ '<div><div class="nm">'+p.name+'</div><div class="sz">مقاس '+it.size+'</div>'
++ '<div class="pr">'+money(p.price * it.qty)+'</div></div>'
++ '<div class="qty"><button onclick="change(\''+k+'\',-1)" aria-label="تقليل">−</button>'
++ '<span>'+it.qty+'</span>'
++ '<button onclick="change(\''+k+'\',1)" aria-label="زيادة">+</button></div>'
++ '</div>';
+}).join("");
+}
+document.getElementById("total").textContent = money(t);
+}
+function openCart(){
+document.getElementById("drawer").classList.add("show");
+document.getElementById("overlay").classList.add("show");
+}
+function closeCart(){
+document.getElementById("drawer").classList.remove("show");
+document.getElementById("overlay").classList.remove("show");
+}
+function order(){
+if(!count()){ openCart(); return; }
+var lines = ["عايز أطلب من JOXS STORE:", ""];
+for(var k in cart){
+var it = cart[k], p = byId(it.id);
+lines.push("• " + p.name + " | مقاس " + it.size + " | عدد " + it.qty + " | " + money(p.price * it.qty));
+}
+lines.push("");
+lines.push("الإجمالي: " + money(total()));
+lines.push("(الشحن بيتحدد حسب المحافظة)");
+window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+}
+var toastT;
+function toast(msg){
+var el = document.getElementById("toast");
+el.textContent = msg;
+el.classList.add("show");
+clearTimeout(toastT);
+toastT = setTimeout(function(){ el.classList.remove("show"); }, 1900);
+}
+document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeCart(); });
 render();
+paintCart();
 </script>
 </body>
 </html>
