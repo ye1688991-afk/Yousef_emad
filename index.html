@@ -1,43 +1,80 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
-<title>Youssef Emad - برمجة الملابس</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JOXS STORE | ملابس رجالي</title>
 <style>
-body { background:#0a0a0a; color:white; text-align:center; font-family:Arial; }
-h1 { color:#ffcc00; font-size:40px; }
-img { width:90%; max-width:300px; border-radius:15px; margin:10px; }
-.box { border:1px solid #ffcc00; padding:20px; margin:20px; border-radius:15px; }
-button { background:#ffcc00; border:none; padding:12px 25px; font-size:18px; border-radius:10px; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f0f0f;color:#fff}
+header{background:#000;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:26px;font-weight:900;letter-spacing:2px}.logo span{color:#d4ff00}
+header a{color:#fff;text-decoration:none;background:#25D366;padding:10px 16px;border-radius:20px;font-weight:bold}
+.hero{text-align:center;padding:50px 20px;background:linear-gradient(180deg,#1a1a1a,#0f0f0f)}
+.hero h1{font-size:42px;line-height:1.2}.hero h1 span{color:#d4ff00}
+.hero p{color:#aaa;margin:15px 0 25px}
+.hero button{background:#d4ff00;border:0;padding:14px 28px;border-radius:25px;font-weight:900;font-size:16px;cursor:pointer}
+.cats{display:flex;gap:10px;justify-content:center;padding:10px;flex-wrap:wrap}
+.cats button{background:#222;color:#fff;border:1px solid #333;padding:10px 20px;border-radius:20px;cursor:pointer}
+.cats button.active{background:#d4ff00;color:#000;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:15px;max-width:1000px;margin:auto}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:#1c1c1c;border-radius:18px;overflow:hidden;padding-bottom:15px}
+.card img{width:100%;height:280px;object-fit:cover}
+.card h3{padding:10px 12px 2px;font-size:17px}
+.card p{padding:0 12px;color:#aaa;font-size:13px}
+.price{padding:8px 12px;font-size:20px;font-weight:900;color:#d4ff00}
+.card a{display:block;margin:0 12px;text-align:center;background:#25D366;color:#fff;text-decoration:none;padding:12px;border-radius:12px;font-weight:bold}
+.info{text-align:center;padding:30px 15px;color:#aaa;line-height:1.8}
+footer{text-align:center;padding:20px;color:#666;font-size:13px}
 </style>
 </head>
 <body>
-<h1>يوسف عماد</h1>
-<p>لبرمجة الملابس | Youssef Emad</p>
+<header><div class="logo">JOXS <span>STORE</span></div><a href="https://wa.me/201040453468">اطلب واتساب</a></header>
 
-<div class="box">
-<h3>تيشيرتات</h3>
-<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500">
-<p>تيشيرتات بتصاميم مخصوص</p>
+<div class="hero">
+<h1>لبسك اللي <span>هيخليك</span><br>مختلف.</h1>
+<p>تيشيرتات - هوديز - بناطيل | خامة نضيفة وسعر على قد الايد</p>
+<button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">تسوق دلوقتي ↓</button>
 </div>
 
-<div class="box">
-<h3>هوديز</h3>
-<img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500">
-<p>هوديز تقيل ومريح</p>
+<div class="cats">
+<button class="active" onclick="filter('all',this)">الكل</button>
+<button onclick="filter('tshirt',this)">تيشيرتات</button>
+<button onclick="filter('hoodie',this)">هوديز</button>
+<button onclick="filter('pants',this)">بناطيل</button>
 </div>
 
-<div class="box">
-<h3>بناطيل</h3>
-<img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500">
-<p>بناطيل جينز عصري</p>
-</div>
+<div class="grid" id="shop">
+<div class="card tshirt"><img src="https://gymarmour.co/cdn/shop/files/44_b41e0a64-8122-4bfb-b403-220996efa712.jpg?v=1750158741&width=3000"><h3>تيشيرت اوفرسايز اسود</h3><p>اوفرسايز - قطن 100% - M / L / XL</p><div class="price">550 ج</div><a href="https://wa.me/201040453468?text=عايز اطلب تيشيرت اوفرسايز اسود من JOXS">اطلب على واتساب</a></div>
 
-<div class="box">
-<h3>اطلب دلوقتي</h3>
-<a href="https://wa.me/201040453468?text=اهلا يوسف، عايز اطلب تصميم ملابس">
-<button>اطلب تصميمك على واتساب</button>
-</a>
-</div>
+<div class="card tshirt"><img src="https://cdn.shopify.com/s/files/1/0560/3206/7658/files/mens-regular-solid-t-shirt-white-856804.jpg?v=1767890955"><h3>تيشيرت اساسي ابيض</h3><p>قطن - مريح - M / L / XL</p><div class="price">550 ج</div><a href="https://wa.me/201040453468?text=عايز اطلب تيشيرت ابيض من JOXS">اطلب على واتساب</a></div>
 
+<div class="card hoodie"><img src="https://mediahub.boohooman.com/cmm16828_stone_xl?qlt=70&w=549&ssz=true&dpr=2"><h3>هودي بيج اوفرسايز</h3><p>تقيل - شتوي - M / L / XL</p><div class="price">800 ج</div><a href="https://wa.me/201040453468?text=عايز اطلب هودي بيج من JOXS">اطلب على واتساب</a></div>
+
+<div class="card hoodie"><img src="https://mediahub.debenhams.au/cmm19313_stone_xl?qlt=70&w=549&ssz=true&dpr=1"><h3>هودي اوفرسايز بيج فاتح</h3><p>خامة تقيلة - M / L / XL</p><div class="price">800 ج</div><a href="https://wa.me/201040453468?text=عايز اطلب هودي بيج فاتح من JOXS">اطلب على واتساب</a></div>
+
+<div class="card pants"><img src="https://img.myshopline.com/image/store/1711368038347/6570ea22418f5ca6e142620f8936c41b.jpg?w=800&h=800"><h3>بنطلون كارجو زيتي</h3><p>باجي - جيوب كارجو - M / L / XL</p><div class="price">500 ج</div><a href="https://wa.me/201040453468?text=عايز اطلب بنطلون كارجو زيتي من JOXS">اطلب على واتساب</a></div>
+
+<div class="card pants"><img src="https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_75,w_1080/v1/assets/images/2026/AUGUST/9/Z7HXKkTO_c7cfcb9848344b36a207e24805b35401.jpg"><h3>بنطلون كارجو اسود</h3><p>باجي - خامة نضيفة - M / L / XL</p><div class="price">500 ج</div><a href="https://wa.me/201040453468?text=عايز اطلب بنطلون كارجو اسود من JOXS">اطلب على واتساب</a></div>
+</div>
+ll
+<div class="info">
+<b style="color:#fff;font-size:20px">ليه تشتري من JOXS ؟</b><br>
+✅ شحن سريع لأي مكان &nbsp; ✅ خامة مضمونة &nbsp; ✅ استبدال سهل<br>
+📍 الشحن: القاهرة والجيزة - باقي المحافظات<br>
+💳 الدفع عند الاستلام
+</div>
+<footer>JOXS STORE © 2026 - All Rights Reserved</footer>
+
+<script>
+function filter(type,btn){
+document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+document.querySelectorAll('.card').forEach(c=>{
+if(type=='all' || c.classList.contains(type)) c.style.display='block'; else c.style.display='none';
+});
+}
+</script>
 </body>
 </html>
